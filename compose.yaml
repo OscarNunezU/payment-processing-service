@@ -8,7 +8,7 @@ x-go-service: &go-service
 
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_USER: platform
       POSTGRES_PASSWORD: platform
